@@ -201,7 +201,7 @@ export default function HomePage() {
               <Link href="/actividades/buceo-la-paz" className="block focus:outline-none">
                 <div className="relative h-72 w-full overflow-hidden">
                   <img
-                    src="/scuba-diving-underwater-la-paz-sea-lions-swimming.jpg"
+                    src="/buceo-la-paz-buzo.jpg"
                     alt="La Paz Diving"
                     className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                   />
