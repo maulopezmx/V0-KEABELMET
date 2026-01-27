@@ -123,7 +123,7 @@ export default function HomePage() {
               <Link href="/actividades/tour-ballena-gris" className="block focus:outline-none">
                 <div className="relative h-72 w-full overflow-hidden">
                   <img
-                    src="/ballena-gris-spyhop.jpg"
+                    src="/ballena-gris-encuentro.jpg"
                     alt="Gray Whale Tour"
                     className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                   />
@@ -162,7 +162,7 @@ export default function HomePage() {
               <Link href="/actividades/buceo-cabo-pulmo" className="block focus:outline-none">
                 <div className="relative h-72 w-full overflow-hidden">
                   <img
-                    src="/buceo-cabo-pulmo-buzo.jpg"
+                    src="/buceo-cabo-pulmo-cardumen.jpg"
                     alt="Cabo Pulmo Diving"
                     className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                   />
