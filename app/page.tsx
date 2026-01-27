@@ -27,8 +27,7 @@ export default function HomePage() {
             Descubre La Paz, donde el desierto conoce el mar
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-white/90">
-            Vive aventuras imborrables en las aguas de Baja California Sur. Nada con lobos marinos, móbulas, avista
-            ballenas por primera vez, y explora playas vírgenes.
+            Vive aventuras imborrables en las aguas de Baja California Sur. Nada con lobos marinos y móbulas, avista ballenas por primera vez y explora playas vírgenes.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">
@@ -49,15 +48,15 @@ export default function HomePage() {
           <div className="mt-16 grid grid-cols-1 gap-8 sm:grid-cols-3">
             <div className="text-center">
               <div className="text-4xl font-bold text-white sm:text-5xl">15+</div>
-              <div className="mt-2 text-sm text-white/80 sm:text-base">Unique Tours</div>
+              <div className="mt-2 text-sm text-white/80 sm:text-base">Experiencias únicas</div>
             </div>
             <div className="text-center">
               <div className="text-4xl font-bold text-white sm:text-5xl">10K+</div>
-              <div className="mt-2 text-sm text-white/80 sm:text-base">Happy Adventurers</div>
+              <div className="mt-2 text-sm text-white/80 sm:text-base">Aventureros satisfechos</div>
             </div>
             <div className="text-center">
-              <div className="text-4xl font-bold text-white sm:text-5xl">5.0</div>
-              <div className="mt-2 text-sm text-white/80 sm:text-base">Average Rating</div>
+              <div className="text-4xl font-bold text-white sm:text-5xl">9.8</div>
+              <div className="mt-2 text-sm text-white/80 sm:text-base">Calificación promedio</div>
             </div>
           </div>
         </div>
@@ -101,11 +100,11 @@ export default function HomePage() {
                 </div>
                 <div className="p-6">
                   <h3 className="text-2xl font-bold text-gray-900">Isla Espíritu Santo</h3>
-                  <p className="mt-3 text-gray-600">Playas vírgenes, aguas turquesas y snorkel increíble</p>
+                  <p className="mt-3 text-gray-600">Playas vírgenes, aguas turquesas y snorkel inolvidable</p>
                   <div className="mt-6 flex items-center justify-between">
                     <div className="text-teal-700">
                       <span className="text-sm">Desde</span>
-                      <span className="ml-1 text-2xl font-bold">$120</span>
+                      <span className="ml-1 text-2xl font-bold">$1800</span>
                     </div>
                     <div className="flex items-center gap-2 text-gray-900">
                       <span className="text-sm font-medium">Saber más</span>
@@ -135,16 +134,16 @@ export default function HomePage() {
                         clipRule="evenodd"
                       />
                     </svg>
-                    <span className="text-sm font-medium text-gray-900">Mar de Cortés</span>
+                    <span className="text-sm font-medium text-gray-900">Baja California Sur</span>
                   </div>
                 </div>
                 <div className="p-6">
-                  <h3 className="text-2xl font-bold text-gray-900">Ve una ballena por primera vez</h3>
-                  <p className="mt-3 text-gray-600">Ver ballenas en México es posible, aquí cómo:</p>
+                  <h3 className="text-2xl font-bold text-gray-900">Ve ballenas por primera vez</h3>
+                  <p className="mt-3 text-gray-600">¿Sabías que ver ballenas en México es posible?</p>
                   <div className="mt-6 flex items-center justify-between">
                     <div className="text-teal-700">
                       <span className="text-sm">Desde</span>
-                      <span className="ml-1 text-2xl font-bold">$180</span>
+                      <span className="ml-1 text-2xl font-bold">$2500</span>
                     </div>
                     <div className="flex items-center gap-2 text-gray-900">
                       <span className="text-sm font-medium">Saber más</span>
@@ -174,7 +173,7 @@ export default function HomePage() {
                         clipRule="evenodd"
                       />
                     </svg>
-                    <span className="text-sm font-medium text-gray-900">Arrecifes de Coral</span>
+                    <span className="text-sm font-medium text-gray-900">Parque Nacional Cabo Pulmo</span>
                   </div>
                 </div>
                 <div className="p-6">
@@ -183,7 +182,7 @@ export default function HomePage() {
                   <div className="mt-6 flex items-center justify-between">
                     <div className="text-teal-700">
                       <span className="text-sm">Desde</span>
-                      <span className="ml-1 text-2xl font-bold">$110</span>
+                      <span className="ml-1 text-2xl font-bold">$3200</span>
                     </div>
                     <div className="flex items-center gap-2 text-gray-900">
                       <span className="text-sm font-medium">Saber más</span>
@@ -213,7 +212,7 @@ export default function HomePage() {
                         clipRule="evenodd"
                       />
                     </svg>
-                    <span className="text-sm font-medium text-gray-900">Colonia de Lobos Marinos</span>
+                    <span className="text-sm font-medium text-gray-900">Arhipiélago Espíritu Santo</span>
                   </div>
                 </div>
                 <div className="p-6">
@@ -222,7 +221,7 @@ export default function HomePage() {
                   <div className="mt-6 flex items-center justify-between">
                     <div className="text-teal-700">
                       <span className="text-sm">Desde</span>
-                      <span className="ml-1 text-2xl font-bold">$150</span>
+                      <span className="ml-1 text-2xl font-bold">$4000</span>
                     </div>
                     <div className="flex items-center gap-2 text-gray-900">
                       <span className="text-sm font-medium">Saber más</span>
@@ -257,11 +256,11 @@ export default function HomePage() {
                 </div>
                 <div className="p-6">
                   <h3 className="text-2xl font-bold text-gray-900">{"Renta un velero"}</h3>
-                  <p className="mt-3 text-gray-600">{"Ya sea por unas horas o para dormir"}</p>
+                  <p className="mt-3 text-gray-600">{"Ideal para unas horas de navegación o para pasar la noche a bordo"}</p>
                   <div className="mt-6 flex items-center justify-between">
                     <div className="text-teal-700">
                       <span className="text-sm">From</span>
-                      <span className="ml-1 text-2xl font-bold">$140</span>
+                      <span className="ml-1 text-2xl font-bold">$12000</span>
                     </div>
                     <div className="flex items-center gap-2 text-gray-900">
                       <span className="text-sm font-medium">Learn More</span>
@@ -291,16 +290,16 @@ export default function HomePage() {
                         clipRule="evenodd"
                       />
                     </svg>
-                    <span className="text-sm font-medium text-gray-900">Protected Natural Area</span>
+                    <span className="text-sm font-medium text-gray-900">Golfo de California</span>
                   </div>
                 </div>
                 <div className="p-6">
                   <h3 className="text-2xl font-bold text-gray-900">{"Renta un Yate"}</h3>
-                  <p className="mt-3 text-gray-600">{"El Golfo de California como te lo mereces"}</p>
+                  <p className="mt-3 text-gray-600">{"Vive el Golfo de California como te lo mereces"}</p>
                   <div className="mt-6 flex items-center justify-between">
                     <div className="text-teal-700">
                       <span className="text-sm">From</span>
-                      <span className="ml-1 text-2xl font-bold">$80</span>
+                      <span className="ml-1 text-2xl font-bold">$30000</span>
                     </div>
                     <div className="flex items-center gap-2 text-gray-900">
                       <span className="text-sm font-medium">Learn More</span>
