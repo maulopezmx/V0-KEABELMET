@@ -415,7 +415,7 @@ export default function HomePage() {
                   </div>
                   <h3 className="mb-2 text-lg font-bold text-gray-900">Grupos reducidos</h3>
                   <p className="text-sm leading-relaxed text-gray-700">
-                    Con nosotros, nunca más de <span className="font-bold text-teal-700">8 por panga</span>. Más
+                    Con nosotros, grupos reducidos <span className="font-bold text-teal-700">por panga</span>. Más
                     espacio, calma y seguridad.
                   </p>
                 </div>
@@ -453,7 +453,7 @@ export default function HomePage() {
                   </div>
                   <h3 className="mb-2 text-lg font-bold text-gray-900">Guía Keabelmet</h3>
                   <p className="text-sm leading-relaxed text-gray-700">
-                    Te compartimos historias, comportamientos y buenas prácticas para cuidar la fauna.
+                    Te compartimos historias, comportamientos de los animales y buenas prácticas para cuidar la fauna.
                   </p>
                 </div>
               </div>
