@@ -135,8 +135,8 @@ export function SafariBahiaMagdalena() {
         <section className="relative">
           <div className="absolute inset-0">
             <Image
-              src="/images/marlin-safari.jpg"
-              alt="Marlin rayado cazando sardinas en Bahía Magdalena"
+              src="/images/marlin-bahia-magdalena-hero.jpeg"
+              alt="Marlin rayado nadando elegantemente en las aguas azules de Bahía Magdalena durante la corrida de sardinas"
               width={1920}
               height={1080}
               className="h-full w-full object-cover"
