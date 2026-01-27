@@ -436,7 +436,7 @@ export default function HomePage() {
                   </div>
                   <h3 className="mb-2 text-lg font-bold text-gray-900">Poca ética y cero ciencia</h3>
                   <p className="text-sm leading-relaxed text-gray-700">
-                    Guías que no respetan a los animales ni explican nada... y eso cambia todo.
+                    Guías que no respetan a los animales ni explican nada... y eso lo cambia todo.
                   </p>
                 </div>
               </div>
@@ -471,9 +471,9 @@ export default function HomePage() {
                     </div>
                     <div className="h-px flex-1 bg-gradient-to-r from-orange-200 to-transparent" />
                   </div>
-                  <h3 className="mb-2 text-lg font-bold text-gray-900">Fotos prometidas... que no llegan</h3>
+                  <h3 className="mb-2 text-lg font-bold text-gray-900">Fotos prometidas... que nunca llegan</h3>
                   <p className="text-sm leading-relaxed text-gray-700">
-                    Te las cobran aparte o nunca aparecen. No es serio.
+                    Te las prometen, pero nunca llegan o no cumplen con lo esperado. No es serio.
                   </p>
                 </div>
               </div>
@@ -490,7 +490,7 @@ export default function HomePage() {
                   </div>
                   <h3 className="mb-2 text-lg font-bold text-gray-900">Foto y video incluidos</h3>
                   <p className="text-sm leading-relaxed text-gray-700">
-                    Lo que vivas, te lo llevas. Siempre incluimos material para revivir tu safari.
+                    Lo que vivas, te lo llevas. Incluimos fotos y videos con opciones premium de edición e impresión.
                   </p>
                 </div>
               </div>
@@ -504,7 +504,7 @@ export default function HomePage() {
         <div className="mx-auto max-w-6xl px-6 py-16">
           <h2 className="text-3xl font-bold">Nuestras expediciones</h2>
           <p className="mt-2 max-w-2xl text-neutral-600">
-            Diseñadas para encuentros responsables con fauna marina y paisajes únicos.
+            Diseñadas para encuentros responsables con la fauna marina y paisajes únicos.
           </p>
 
           <div className="mt-8 grid gap-8 md:grid-cols-3">
@@ -519,12 +519,11 @@ export default function HomePage() {
                 duration: "Día completo",
                 capacity: "2-6 Personas",
                 features: [
-                  "Snorkeling",
+                  "Equipo de snorkel",
                   "Vida marina",
                   "Transporte",
-                  "Lunch Incluido",
-                  "Equipo de snorkel",
-                  "Videos y fotos",
+                  "Lunch",
+                  "Fotos y videos",
                 ],
                 price: 165,
               },
