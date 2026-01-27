@@ -123,7 +123,7 @@ export default function HomePage() {
               <Link href="/actividades/tour-ballena-gris" className="block focus:outline-none">
                 <div className="relative h-72 w-full overflow-hidden">
                   <img
-                    src="/gray-whale-breaching-sunset-sea-of-cortez.jpg"
+                    src="/ballena-gris-spyhop.jpg"
                     alt="Gray Whale Tour"
                     className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                   />
