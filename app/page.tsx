@@ -84,7 +84,7 @@ export default function HomePage() {
               <Link href="/actividades/tour-espiritu-santo" className="block focus:outline-none">
                 <div className="relative h-72 w-full overflow-hidden">
                   <img
-                    src="/pristine-beach-turquoise-water-espiritu-santo-isla.jpg"
+                    src="/lobo-marino-espiritu-santo.jpg"
                     alt="Espíritu Santo Island"
                     className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                   />
