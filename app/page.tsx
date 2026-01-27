@@ -240,7 +240,7 @@ export default function HomePage() {
               <Link href="/actividades/renta-velero" className="block focus:outline-none">
                 <div className="relative h-72 w-full overflow-hidden">
                   <img
-                    src="/ sailboat-sailing-sunset-sea-of-cortez-romantic.jpg"
+                    src="/velerosunset.png"
                     alt="Sailboat Rental"
                     className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                   />
@@ -279,7 +279,7 @@ export default function HomePage() {
               <Link href="/actividades/renta-yate" className="block focus:outline-none">
                 <div className="relative h-72 w-full overflow-hidden">
                   <img
-                    src="/luxury-yacht-ocean-balandra-beach-turquoise-lagoon.jpg"
+                    src="/yate1.png"
                     alt="Yacht Rental"
                     className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                   />
